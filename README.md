@@ -2,6 +2,8 @@
 
 **RuralPulse AI** is the rural redesign of UrbanPulse AI: a lightweight, mobile-friendly public-infrastructure planning prototype for village and Gram Panchayat teams. Rather than simply changing labels, it replaces smart-city assumptions with hamlet-level drinking water, irrigation, rural access roads, sanitation, health, education, lighting, food distribution and transport workflows.
 
+**Live portfolio demo:** https://tharun-ruralpulse.onrender.com/ (free static deployment, fictional local data)
+
 ## Problem and scope
 
 A small rural council needs one practical place to track public assets, review household grievances, see service-demand constraints and coordinate available field crews. The demo is designed for constrained bandwidth: no CDN, no external font, map, API, model service or account sign-in is required.
@@ -60,6 +62,8 @@ npm run build
 ```
 
 The domain suite covers input validation, inspection scoring, essential-service priority, classification, demand thresholds, crew matching and valid status transitions. The optional Chromium smoke test exercises the actual site, including asset creation/update, grievance classification/assignment/closure, demand editing, persistence, role previews, audit, and desktop/mobile layout. Set `CHROMIUM_PATH` if using a separate Chromium binary.
+
+Render deploy reports live; HTTP 200 and all four static files matched the locally tested files byte for byte. The desktop/mobile workflow also passed against the public URL through the test environment proxy (Chromium needed its proxy certificate exception).
 
 ## Architecture
 
