@@ -1,0 +1,11 @@
+{
+  "name": "ruralpulse-ai",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Offline-friendly rural infrastructure decision-support demo",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/domain.test.cjs",
+    "build": "node scripts/build.cjs"
+  }
+}
